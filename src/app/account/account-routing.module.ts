@@ -14,9 +14,9 @@ const routes: Routes = [
         children: [
             { path: 'login', component: LoginComponent },
             { path: 'register', component: RegisterComponent },
-            { path: 'verify-email', component: VerifyEmailComponent },
-            { path: 'forgot-password', component: ForgotPasswordComponent },
-            { path: 'reset-password', component: ResetPasswordComponent }
+            { path: 'verify-email', component: VerifyEmailComponent, data: { public: true } },
+            { path: 'forgot-password', component: ForgotPasswordComponent, data: { public: true } },
+            { path: 'reset-password', component: ResetPasswordComponent, data: { public: true } }
         ]
     }
 ];
